@@ -1,4 +1,4 @@
-# spider-server_S
+# Spider Server
 
 Home lab doméstico montado sobre un portátil antiguo, con filtrado de publicidad y rastreadores en toda la red, acceso privado desde fuera de casa y una familia de servicios propios (mapa colaborativo, visor de noticias y comunicaciones en campo) pensados para ejecutarse en hardware modesto.
 
